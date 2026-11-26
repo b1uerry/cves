@@ -134,7 +134,7 @@ CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H = 8.1
 - [CWE-340: Generation of Predictable Numbers or Identifiers](https://cwe.mitre.org/data/definitions/340.html)
 - [CWE-331: Insufficient Entropy](https://cwe.mitre.org/data/definitions/331.html)
 
-## Proof of Concept
+## Exploitation
 
 `exp.py` (Python 3, standard library only) performs the complete chain:
 
@@ -161,6 +161,12 @@ Expected output (trimmed):
 [+] created administrator 'audit_demo' (status 0)
 [+] login check: level=7, body=admin
 ```
+
+
+https://github.com/user-attachments/assets/58046bfe-9dd4-432e-a7d6-a232f422dc36
+
+
+
 
 Use it only against equipment you own or are explicitly authorised to test.
 
